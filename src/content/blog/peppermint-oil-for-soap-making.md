@@ -144,7 +144,7 @@ For bulk purchasing, buyers may want to review the product's basic specification
 - Odor
 
 These values help describe the product and provide a basis for comparing different batches. The acceptable ranges should be confirmed against the supplier's actual product specification rather than assumed to be identical for every peppermint oil.
-
+![Handmade peppermint soap bars](/images/peppermint-oil-soap-products.jpg)
 ## 6. What Should Soap Manufacturers Check Before Buying in Bulk?
 
 For manufacturers, choosing a peppermint oil supplier is not only about the quoted price. The product needs to suit the formulation and the supplier needs to support the buyer's purchasing requirements.
