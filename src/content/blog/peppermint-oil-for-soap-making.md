@@ -51,7 +51,7 @@ Soap makers should consider:
 - Whether the scent works well with other fragrance ingredients
 
 The final aroma may differ from the smell of the raw essential oil. It is therefore useful to test a small batch before moving to larger production.
-
+![Cold process soap making with peppermint essential oil](/images/peppermint-oil-cold-process-soap.jpg)
 ### Melt-and-Pour Soap
 
 Melt-and-pour soap offers a different approach because the soap base is already prepared. Peppermint oil is usually incorporated into the melted base according to the base manufacturer's instructions.
@@ -103,6 +103,7 @@ Peppermint oil can also be blended with other essential oils:
 - **Floral oils:** [Lavender essential oil](https://www.yuhuibiotec.com/products/lavender-oil/) can soften the sharpness of peppermint.
 
 Small-scale blending trials are useful because the final fragrance can change when the oils are incorporated into a soap base.
+![Peppermint essential oil and fresh mint leaves](/images/peppermint-oil-aroma-profile.jpg)
 
 ## 5. How to Choose Peppermint Oil for Soap Making
 
