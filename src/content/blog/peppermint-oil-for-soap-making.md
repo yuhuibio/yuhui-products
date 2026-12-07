@@ -114,7 +114,7 @@ The botanical name of peppermint is *Mentha × piperita*.
 
 It should not be confused with Chinese mint oil, commonly associated with *Mentha haplocalyx*, or spearmint oil, *Mentha spicata*. These oils have different botanical identities and aroma characteristics.
 
-If you are comparing different mint oils, see our related article on [Chinese Mint Oil vs. Peppermint Oil](#) for a closer look at their differences.
+If you are comparing different mint oils, see our related article on [Chinese Mint Oil vs. Peppermint Oil](https://www.yuhuibiotec.com/blog/chinese-mint-oil-vs-peppermint-oil/) for a closer look at their differences.
 
 ### Extraction Method
 
