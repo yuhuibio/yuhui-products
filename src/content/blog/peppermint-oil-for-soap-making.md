@@ -5,7 +5,7 @@ pubDate: 2026-12-07
 category: "Essential Oils 101"
 slug: "peppermint-oil-for-soap-making"
 author: "Sophia"
-img: "/images/peppermint-oil-soap-making.jpg"
+image: "/images/peppermint-oil-soap-making.jpg"
 topics:
   - peppermint-oil
   - soap-making
