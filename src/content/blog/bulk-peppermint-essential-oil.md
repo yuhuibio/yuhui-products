@@ -8,8 +8,6 @@ author: "Sophia"
 img: "/images/bulk-peppermint-essential-oil.jpg"
 topics:
   - peppermint-oil
-  - bulk-essential-oils
-  - essential-oil-suppliers
 ---
 
 # Bulk Peppermint Essential Oil: Specifications, Packaging and Wholesale Purchasing
@@ -38,6 +36,7 @@ The proportions of these constituents can vary depending on the plant variety, g
 For B2B buyers, botanical identity is particularly important. Peppermint oil should not be confused with cornmint oil or other mint essential oils, even though they may share some aromatic characteristics.
 
 When requesting a quotation, confirm the botanical name, plant part and extraction method rather than relying on the general product name alone.
+![Fresh peppermint leaves used for essential oil production](/images/peppermint-essential-oil-raw-material.jpg)
 
 ## 2. Bulk Peppermint Oil Specifications: What Should Buyers Check?
 
@@ -173,6 +172,7 @@ Before arranging a commercial shipment, confirm:
 - Applicable transportation documentation
 
 For repeat orders, it is also useful to agree on packaging specifications in advance to maintain consistency between shipments.
+![Bulk essential oil packaging for wholesale distribution](/images/bulk-peppermint-oil-packaging.jpg)
 
 ## 5. Storage and Handling of Bulk Peppermint Essential Oil
 
