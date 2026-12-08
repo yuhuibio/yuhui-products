@@ -173,7 +173,7 @@ Before arranging a commercial shipment, confirm:
 - Applicable transportation documentation
 
 For repeat orders, it is also useful to agree on packaging specifications in advance to maintain consistency between shipments.
-![Bulk essential oil packaging for wholesale distribution](/images/bulk-peppermint-oil-packaging.jpg)
+<img src="/images/bulk-peppermint-oil-packaging.jpg" alt="Bulk essential oil packaging for wholesale distribution" />
 
 ## 5. Storage and Handling of Bulk Peppermint Essential Oil
 
