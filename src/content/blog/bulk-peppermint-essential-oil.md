@@ -124,6 +124,7 @@ Depending on the destination country, application and shipping arrangements, buy
 Document availability depends on the product and supplier's documentation arrangements. Not every document is automatically included with every order.
 
 Importers should also check the applicable documentation and import requirements in their destination market.
+![Quality inspection of peppermint essential oil samples](/images/peppermint-oil-quality-inspection.jpg)
 
 ## 4. Bulk Peppermint Oil Packaging Options
 
