@@ -173,11 +173,16 @@ Before arranging a commercial shipment, confirm:
 - Applicable transportation documentation
 
 For repeat orders, it is also useful to agree on packaging specifications in advance to maintain consistency between shipments.
-<img src="/images/bulk-peppermint-oil-packaging.jpg" alt="Bulk essential oil packaging for wholesale distribution" />
+
+![Bulk essential oil packaging for wholesale distribution](/images/bulk-peppermint-oil-packaging.jpg)
 
 ## 5. Storage and Handling of Bulk Peppermint Essential Oil
 
 Peppermint essential oil contains volatile aromatic compounds. Exposure to excessive heat, light and air may affect its aroma and product quality.
+
+For importers and distributors maintaining inventory, proper storage is important.
+
+Consider the following practices:
 
 For importers and distributors maintaining inventory, proper storage is important.
 
